@@ -155,12 +155,14 @@ async def chat_with_dj(message: ChatMessage):
         context = ""
         if session_memory.get("music_history"):
             recent_songs = session_memory["music_history"][-3:]  # Last 3 songs
-            context += f"Recent songs played: {', '.join([f'{s.get('artist', '')} - {s.get('title', '')}' for s in recent_songs])}. "
+            song_list = ', '.join([f"{s.get('artist', '')} - {s.get('title', '')}" for s in recent_songs])
+            context += f"Recent songs played: {song_list}. "
         
         if session_memory.get("user_preferences"):
             prefs = session_memory["user_preferences"]
             if prefs:
-                context += f"User preferences: {', '.join([f'{k}: {v}' for k, v in prefs.items()])}. "
+                pref_list = ', '.join([f"{k}: {v}" for k, v in prefs.items()])
+                context += f"User preferences: {pref_list}. "
 
         full_message = f"{context}User says: {message.message}"
         user_msg = UserMessage(text=full_message)
