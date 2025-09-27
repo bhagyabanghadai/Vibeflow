@@ -39,8 +39,22 @@ const Navigation = () => {
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.95 }}
         >
-          <div className="logo-orb">
-            <div className="logo-pulse"></div>
+          <div className="unique-logo">
+            <div className="ai-brain">
+              <div className="neural-node node-1"></div>
+              <div className="neural-node node-2"></div>
+              <div className="neural-node node-3"></div>
+              <div className="connection-line line-1"></div>
+              <div className="connection-line line-2"></div>
+              <div className="connection-line line-3"></div>
+            </div>
+            <div className="sound-wave">
+              <div className="wave-bar bar-1"></div>
+              <div className="wave-bar bar-2"></div>
+              <div className="wave-bar bar-3"></div>
+              <div className="wave-bar bar-4"></div>
+            </div>
+            <div className="logo-glow-effect"></div>
           </div>
           <span className="logo-text">VibeFlow</span>
         </motion.div>
