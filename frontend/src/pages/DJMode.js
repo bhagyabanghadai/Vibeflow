@@ -190,7 +190,7 @@ const DJMode = () => {
   };
 
   const getDJInfo = () => {
-    return personalities[currentDJ] || { name: "DJ Vibe", style: "🎧 Party & High Energy" };
+    return personalities[currentDJ] || { name: "Auri", style: "🌌 Adaptive Companion" };
   };
 
   const getDJAvatar = () => {

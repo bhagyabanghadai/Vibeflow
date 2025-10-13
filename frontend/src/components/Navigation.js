@@ -18,11 +18,11 @@ const Navigation = () => {
 
   const navItems = [
     { path: "/", icon: Home, label: "Home", gradient: "from-cyan-400 to-blue-500" },
-    { path: "/dj", icon: Mic, label: "DJ Mode", gradient: "from-purple-400 to-pink-500" },
-    { path: "/personalities", icon: Heart, label: "DJs", gradient: "from-pink-400 to-red-500" },
-    { path: "/vibe-rooms", icon: Users, label: "Vibe Rooms", gradient: "from-green-400 to-cyan-500" },
-    { path: "/send-vibe", icon: Send, label: "Send Vibe", gradient: "from-yellow-400 to-orange-500" },
-    { path: "/library", icon: Library, label: "Library", gradient: "from-indigo-400 to-purple-500" },
+    { path: "/dj", icon: Mic, label: "Talk to Auri", gradient: "from-purple-400 to-pink-500" },
+    { path: "/personalities", icon: Heart, label: "DJ Personalities", gradient: "from-pink-400 to-red-500" },
+    { path: "/vibe-rooms", icon: Users, label: "GeoSound Map", gradient: "from-green-400 to-cyan-500" },
+    { path: "/send-vibe", icon: Send, label: "Sound Postcard", gradient: "from-yellow-400 to-orange-500" },
+    { path: "/library", icon: Library, label: "Mood Graph", gradient: "from-indigo-400 to-purple-500" },
   ];
 
   return (
@@ -56,7 +56,7 @@ const Navigation = () => {
             </div>
             <div className="logo-glow-effect"></div>
           </div>
-          <span className="logo-text">VibeFlow</span>
+          <span className="logo-text">Aureya</span>
         </motion.div>
       </div>
 
@@ -66,7 +66,7 @@ const Navigation = () => {
           <Search className="search-icon" />
           <input 
             type="text" 
-            placeholder="Search music, DJs, vibes..." 
+            placeholder="Search moods, places, and sounds..."
             className="search-input"
           />
         </div>

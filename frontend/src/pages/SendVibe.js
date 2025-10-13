@@ -9,10 +9,10 @@ const SendVibe = () => {
   const [recipientName, setRecipientName] = useState("");
 
   const popularTracks = [
-    { id: 1, title: "Midnight Vibes", artist: "ChillHop Collective", mood: "Chill" },
-    { id: 2, title: "Electric Dreams", artist: "Neon Pulse", mood: "Energy" },
-    { id: 3, title: "Coffee Shop Jazz", artist: "Smooth Collective", mood: "Relaxed" },
-    { id: 4, title: "Nostalgic Waves", artist: "Retro Synth", mood: "Nostalgic" },
+    { id: 1, title: "Kerala Monsoon Echoes", artist: "Malabar Ensemble", mood: "Calm" },
+    { id: 2, title: "Lagos Night Pulse", artist: "Afrobeats Collective", mood: "Vibrant" },
+    { id: 3, title: "Tokyo Skyline Drift", artist: "Shibuya Frequencies", mood: "Focus" },
+    { id: 4, title: "Reykjavík Aurora Drift", artist: "Polar Echo", mood: "Dream" },
   ];
 
   const startRecording = () => {
@@ -20,14 +20,14 @@ const SendVibe = () => {
     // Voice recording logic would go here
     setTimeout(() => {
       setIsRecording(false);
-      setVoiceMessage("Hey! I found this amazing track and thought of you. Hope it brings some good vibes to your day! 🎵");
+      setVoiceMessage("Hey! I found this beautiful soundscape and wanted you to feel it with me. Sending a little piece of the world your way. 🌍🎶");
     }, 3000);
   };
 
   const sendVibe = () => {
     if (selectedTrack && recipientName) {
-      // Send vibe logic
-      alert(`Vibe sent to ${recipientName}! 🎵✨`);
+      // Send postcard logic
+      alert(`Sound postcard sent to ${recipientName}! 🌍🎶`);
     }
   };
 
@@ -41,15 +41,15 @@ const SendVibe = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
         >
-          <h1 className="page-title">Send a Vibe</h1>
+          <h1 className="page-title">Send a Sound Postcard</h1>
           <p className="page-subtitle">
-            Share a song with a personal voice message. 
-            Create beautiful musical gifts for friends and loved ones.
+            Share an emotion, a city, and a story in one tap.
+            Craft immersive musical gifts with your voice and Aureya's global catalog.
           </p>
         </motion.div>
       </div>
 
-      {/* Send Vibe Form */}
+      {/* Sound Postcard Form */}
       <div className="send-vibe-container">
         
         {/* Step 1: Choose Track */}
@@ -167,13 +167,13 @@ const SendVibe = () => {
               disabled={!selectedTrack || !recipientName}
             >
               <Send className="send-icon" />
-              <span>Send Vibe</span>
+              <span>Send Postcard</span>
             </motion.button>
           </div>
         </motion.div>
       </div>
 
-      {/* Vibe Preview */}
+      {/* Sound Postcard Preview */}
       {selectedTrack && (
         <motion.div
           className="vibe-preview"
@@ -181,7 +181,7 @@ const SendVibe = () => {
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.5 }}
         >
-          <h4>Vibe Preview</h4>
+          <h4>Postcard Preview</h4>
           <div className="preview-card">
             <div className="preview-bg">
               <div className="preview-overlay"></div>
@@ -190,7 +190,7 @@ const SendVibe = () => {
             <div className="preview-content">
               <div className="preview-header">
                 <Heart className="heart-icon" />
-                <span>A vibe from you</span>
+                <span>A sound postcard from you</span>
               </div>
               
               <div className="preview-track">
