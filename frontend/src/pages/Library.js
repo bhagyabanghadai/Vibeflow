@@ -13,29 +13,29 @@ const Library = () => {
     setMusicHistory([
       {
         id: 1,
-        title: "Electric Dreams",
-        artist: "Neon Pulse",
+        title: "Lagoon Sunrise",
+        artist: "Afrobeats Collective",
         playedAt: "2 hours ago",
-        dj: "DJ Vibe",
-        mood: "Energy",
+        dj: "Auri • Lagos",
+        mood: "Vibrant",
         duration: "3:45"
       },
       {
         id: 2,
-        title: "Moonlight Sonata (Lo-Fi)",
-        artist: "ChillHop Collective",
+        title: "Kerala Monsoon Echoes",
+        artist: "Malabar Ensemble",
         playedAt: "4 hours ago",
-        dj: "DJ Whisper",
-        mood: "Chill",
+        dj: "Auri • Kerala",
+        mood: "Calm",
         duration: "4:12"
       },
       {
         id: 3,
-        title: "Bohemian Rhapsody",
-        artist: "Queen",
+        title: "Tokyo Skyline Drift",
+        artist: "Shibuya Frequencies",
         playedAt: "1 day ago",
-        dj: "DJ Retro",
-        mood: "Classic",
+        dj: "Auri • Tokyo",
+        mood: "Focus",
         duration: "5:55"
       }
     ]);
@@ -43,18 +43,18 @@ const Library = () => {
     setFavorites([
       {
         id: 1,
-        title: "Midnight City",
-        artist: "M83",
+        title: "Aurora Drift",
+        artist: "Polar Echo",
         addedAt: "3 days ago",
-        dj: "DJ Whisper",
+        dj: "Auri • Reykjavík",
         playCount: 12
       },
       {
         id: 2,
-        title: "One More Time",
-        artist: "Daft Punk",
+        title: "Lagos Night Pulse",
+        artist: "Afrobeats Collective",
         addedAt: "1 week ago",
-        dj: "DJ Vibe",
+        dj: "Auri • Lagos",
         playCount: 8
       }
     ]);
@@ -63,17 +63,41 @@ const Library = () => {
       date: "Today",
       totalSongs: 15,
       totalTime: "2h 34m",
-      topGenre: "Lo-Fi Hip Hop",
-      topDJ: "DJ Whisper",
-      mood: "Chill & Focused",
-      summary: "You had a productive day with chill vibes. Your taste leaned towards atmospheric tracks perfect for focus work."
+      topGenre: "Global Chill",
+      topDJ: "Auri",
+      mood: "Calm & Focused",
+      summary: "Your soundtrack moved smoothly across continents. Auri balanced ambient mornings with energizing Afro-fusion afternoons."
     });
   }, []);
 
+  const moodInsights = [
+    {
+      id: 1,
+      title: "Energy Curve",
+      value: "Balanced",
+      description: "Your day flowed from calm mornings to upbeat afternoons with a gentle evening wind-down.",
+      gradient: "from-purple-500 to-indigo-500"
+    },
+    {
+      id: 2,
+      title: "Top Emotion",
+      value: "Focused",
+      description: "Auri kept you in the zone with atmospheric electronic and lo-fi instrumentals.",
+      gradient: "from-blue-500 to-cyan-500"
+    },
+    {
+      id: 3,
+      title: "Global Journey",
+      value: "4 Regions",
+      description: "You explored soundscapes from Tokyo, Lagos, São Paulo, and Reykjavík via the GeoSound map.",
+      gradient: "from-emerald-500 to-teal-500"
+    }
+  ];
+
   const tabs = [
-    { id: "history", label: "History", icon: Clock },
-    { id: "favorites", label: "Favorites", icon: Heart },
-    { id: "recap", label: "Daily Recap", icon: Calendar }
+    { id: "history", label: "Journey", icon: Clock },
+    { id: "favorites", label: "Saved", icon: Heart },
+    { id: "recap", label: "Daily Pulse", icon: Calendar }
   ];
 
   return (
@@ -86,10 +110,9 @@ const Library = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
         >
-          <h1 className="page-title">Your Music Library</h1>
+          <h1 className="page-title">Your Mood Graph</h1>
           <p className="page-subtitle">
-            Your personal collection of conversations, discoveries, and musical memories 
-            curated by your AI DJs.
+            Track how Aureya adapts to your energy, emotions, and discoveries across every conversation.
           </p>
         </motion.div>
       </div>
@@ -122,7 +145,24 @@ const Library = () => {
 
       {/* Content Area */}
       <div className="library-content">
-        
+
+        <motion.div
+          className="insights-grid"
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6 }}
+        >
+          {moodInsights.map((insight) => (
+            <div key={insight.id} className="insight-card">
+              <div className={`insight-badge bg-gradient-to-r ${insight.gradient}`}>
+                <span className="insight-value">{insight.value}</span>
+              </div>
+              <h3>{insight.title}</h3>
+              <p>{insight.description}</p>
+            </div>
+          ))}
+        </motion.div>
+
         {/* History Tab */}
         {activeTab === "history" && (
           <motion.div
@@ -133,7 +173,7 @@ const Library = () => {
           >
             <div className="section-header">
               <h3>Recently Played</h3>
-              <p>Tracks discovered through your AI DJ conversations</p>
+              <p>Moments Auri crafted in response to your mood and voice cues</p>
             </div>
 
             <div className="history-list">
@@ -195,7 +235,7 @@ const Library = () => {
           >
             <div className="section-header">
               <h3>Your Favorites</h3>
-              <p>Songs you've loved and saved from your DJ sessions</p>
+              <p>Songs you've loved and saved from your Aureya sessions</p>
             </div>
 
             <div className="favorites-grid">

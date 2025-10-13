@@ -12,49 +12,49 @@ const VibeRooms = () => {
     setActiveRooms([
       {
         id: 1,
-        name: "Late Night Study Vibes",
-        dj: "DJ Whisper",
-        djEmoji: "🌙",
-        currentSong: "Moonlight Sonata (Lo-Fi Remix)",
-        artist: "ChillHop Collective",
+        name: "Kerala Rain Rituals",
+        dj: "Auri • India",
+        djEmoji: "🌧️",
+        currentSong: "Monsoon Echoes",
+        artist: "Malabar Ensemble",
         listeners: 127,
-        mood: "Chill",
+        mood: "Calm",
         color: "from-blue-500 to-cyan-500",
         isLive: true
       },
       {
         id: 2,
-        name: "Friday Night Energy 🔥",
-        dj: "DJ Vibe",
-        djEmoji: "🎧",
-        currentSong: "Electric Dreams",
-        artist: "Neon Pulse",
+        name: "Lagos Night Pulse",
+        dj: "Auri • Nigeria",
+        djEmoji: "🌆",
+        currentSong: "Lagoon Sunrise",
+        artist: "Afrobeats Collective",
         listeners: 342,
-        mood: "Hype",
+        mood: "Vibrant",
         color: "from-purple-500 to-pink-500",
         isLive: true
       },
       {
         id: 3,
-        name: "Classic Rock Journey",
-        dj: "DJ Retro",
-        djEmoji: "📻",
-        currentSong: "Bohemian Rhapsody",
-        artist: "Queen",
+        name: "Tokyo Neon Flow",
+        dj: "Auri • Japan",
+        djEmoji: "🗼",
+        currentSong: "Skyline Pulse",
+        artist: "Shibuya Frequencies",
         listeners: 89,
-        mood: "Classic",
+        mood: "Future",
         color: "from-orange-500 to-red-500",
         isLive: true
       },
       {
         id: 4,
-        name: "Morning Coffee Beats",
-        dj: "DJ Whisper",
-        djEmoji: "🌙",
-        currentSong: "Coffee Shop Jazz",
-        artist: "Smooth Collective",
+        name: "Reykjavík Aurora Drift",
+        dj: "Auri • Iceland",
+        djEmoji: "🧊",
+        currentSong: "Aurora Drift",
+        artist: "Polar Echo",
         listeners: 203,
-        mood: "Relaxed",
+        mood: "Dream",
         color: "from-green-500 to-teal-500",
         isLive: true
       }
@@ -80,10 +80,9 @@ const VibeRooms = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
         >
-          <h1 className="page-title">Live Vibe Rooms</h1>
+          <h1 className="page-title">GeoSound Map</h1>
           <p className="page-subtitle">
-            Join synchronized listening sessions with friends worldwide. 
-            Same music, same moment, shared experience.
+            Travel the world through sound. Drop into live cultural soundscapes curated by Auri in real time.
           </p>
         </motion.div>
 
@@ -97,7 +96,7 @@ const VibeRooms = () => {
           transition={{ duration: 0.8, delay: 0.2 }}
         >
           <Plus className="btn-icon" />
-          <span>Create Room</span>
+          <span>Drop Sound Capsule</span>
         </motion.button>
       </div>
 
@@ -337,8 +336,8 @@ const VibeRooms = () => {
               exit={{ scale: 0.8, opacity: 0 }}
               onClick={(e) => e.stopPropagation()}
             >
-              <h2>Create Your Vibe Room</h2>
-              <p>Start a listening session and invite friends to join your musical journey</p>
+              <h2>Create Your Sound Capsule</h2>
+              <p>Broadcast your surroundings and invite friends to step into your sonic world.</p>
               
               <div className="create-form">
                 <input 
@@ -348,10 +347,10 @@ const VibeRooms = () => {
                 />
                 
                 <select className="dj-select">
-                  <option>Choose your DJ</option>
-                  <option>DJ Vibe - Party & Energy</option>
-                  <option>DJ Whisper - Chill & Atmospheric</option>
-                  <option>DJ Retro - Classic Radio Style</option>
+                  <option>Select an Auri locale</option>
+                  <option>Auri • Lagos – Vibrant Afrofusion</option>
+                  <option>Auri • Kerala – Monsoon Calm</option>
+                  <option>Auri • Tokyo – Neon Focus</option>
                 </select>
 
                 <div className="create-actions">

@@ -35,7 +35,7 @@ const PersonalitySelection = () => {
     vibe: {
       emoji: "🎧",
       color: "from-purple-500 to-pink-500",
-      description: "High-energy party master who knows how to get the crowd moving. Loves drops, beats, and pure energy.",
+      description: "Aureya's hype persona who knows how to get the crowd moving. Loves drops, beats, and pure energy.",
       specialties: ["EDM", "Hip-Hop", "Party Anthems", "High Energy"],
       catchphrase: "Let's turn this up and feel the bass! 🔥",
       background: "dj-vibe-bg"
@@ -43,7 +43,7 @@ const PersonalitySelection = () => {
     whisper: {
       emoji: "🌙",
       color: "from-blue-500 to-cyan-500",
-      description: "Late-night philosopher who creates atmospheric soundscapes. Perfect for study sessions and midnight vibes.",
+      description: "Auri's late-night philosopher who creates atmospheric soundscapes. Perfect for study sessions and midnight vibes.",
       specialties: ["Lo-Fi", "Ambient", "Jazz", "Chill Hip-Hop"],
       catchphrase: "Let the night embrace your soul with gentle melodies...",
       background: "dj-whisper-bg"
@@ -51,7 +51,7 @@ const PersonalitySelection = () => {
     retro: {
       emoji: "📻",
       color: "from-orange-500 to-red-500",
-      description: "Classic radio host with decades of music knowledge. Stories, nostalgia, and timeless tracks.",
+      description: "Auri's classic radio host with decades of music knowledge. Stories, nostalgia, and timeless tracks.",
       specialties: ["Classic Rock", "Oldies", "Funk", "Disco"],
       catchphrase: "Now here's a track that takes me back...",
       background: "dj-retro-bg"

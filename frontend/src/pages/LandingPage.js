@@ -16,16 +16,16 @@ const LandingPage = () => {
   }, []);
 
   const trendingTracks = [
-    { title: "Electric Dreams", artist: "Neon Pulse", listeners: "2.1M" },
-    { title: "Midnight Vibes", artist: "DJ Whisper", listeners: "1.8M" },
-    { title: "Bass Drop Heaven", artist: "DJ Vibe", listeners: "3.2M" },
-    { title: "Retro Waves", artist: "DJ Retro", listeners: "1.5M" },
+    { title: "Monsoon Echoes", artist: "Auri in Kerala", listeners: "92k", region: "India" },
+    { title: "Lagoon Sunrise", artist: "Auri in Lagos", listeners: "115k", region: "Nigeria" },
+    { title: "Skyline Pulse", artist: "Auri in Tokyo", listeners: "134k", region: "Japan" },
+    { title: "Aurora Drift", artist: "Auri in Reykjavík", listeners: "68k", region: "Iceland" },
   ];
 
   const stats = [
-    { icon: Users, label: "Active Listeners", value: "12.5M", gradient: "from-cyan-400 to-blue-500" },
-    { icon: Music, label: "Songs Played", value: "450M", gradient: "from-purple-400 to-pink-500" },
-    { icon: Zap, label: "AI Conversations", value: "8.7M", gradient: "from-green-400 to-cyan-500" },
+    { icon: Users, label: "Mood Matches Today", value: "128,540", gradient: "from-cyan-400 to-blue-500" },
+    { icon: Music, label: "GeoSound Regions", value: "142", gradient: "from-purple-400 to-pink-500" },
+    { icon: Zap, label: "Conversations with Auri", value: "8.7M", gradient: "from-green-400 to-cyan-500" },
   ];
 
   return (
@@ -40,12 +40,12 @@ const LandingPage = () => {
             transition={{ duration: 1, ease: "easeOut" }}
           >
             <h1 className="hero-title">
-              <span className="title-line">Your AI DJ</span>
-              <span className="title-line gradient-text">is waiting.</span>
+              <span className="title-line">Aureya</span>
+              <span className="title-line gradient-text">Your Music. Your Mood. Your World.</span>
             </h1>
             <p className="hero-subtitle">
-              Experience music like never before. Talk to your personal AI DJ, 
-              discover new vibes, and join live listening rooms with friends worldwide.
+              Talk to Auri, the AI DJ who listens to your voice, senses your emotion, and spins sounds from any place on Earth.
+              Explore cultures through music, craft immersive vibes, and let Aureya learn the rhythm of your life.
             </p>
           </motion.div>
 
@@ -74,13 +74,13 @@ const LandingPage = () => {
                     ))}
                   </div>
                 </div>
-                <span className="cta-text">Start Talking to Your DJ</span>
+                <span className="cta-text">Talk to Auri</span>
               </div>
             </Link>
             
-            <Link to="/personalities" className="secondary-cta">
+            <Link to="/vibe-rooms" className="secondary-cta">
               <Play className="play-icon" />
-              <span>Meet Your DJs</span>
+              <span>Explore GeoSound</span>
             </Link>
           </motion.div>
         </div>
@@ -151,7 +151,7 @@ const LandingPage = () => {
           transition={{ duration: 0.8 }}
         >
           <TrendingUp className="section-icon" />
-          <h2 className="section-title">Trending Now</h2>
+          <h2 className="section-title">Trending Around the World</h2>
         </motion.div>
 
         <div className="trending-grid">
@@ -174,7 +174,7 @@ const LandingPage = () => {
                 <p className="track-artist">{track.artist}</p>
                 <div className="track-stats">
                   <Users className="listeners-icon" />
-                  <span>{track.listeners} listeners</span>
+                  <span>{track.listeners} listeners • {track.region}</span>
                 </div>
               </div>
             </motion.div>
@@ -201,8 +201,8 @@ const LandingPage = () => {
             transition={{ duration: 0.8, delay: 0.2 }}
           >
             <div className="feature-icon">🎧</div>
-            <h3>AI DJ Conversations</h3>
-            <p>Talk naturally with AI DJs who understand your mood and play perfect tracks</p>
+            <h3>Emotion-Adaptive Engine</h3>
+            <p>Auri hears your tone, detects your energy, and curates evolving playlists in real time.</p>
           </motion.div>
 
           <motion.div
@@ -211,9 +211,9 @@ const LandingPage = () => {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.4 }}
           >
-            <div className="feature-icon">🌐</div>
-            <h3>Live Vibe Rooms</h3>
-            <p>Join synchronized listening sessions with friends around the world</p>
+            <div className="feature-icon">🗺️</div>
+            <h3>GeoSound Map</h3>
+            <p>Travel through music cities, discover local artists, and send sound postcards across the globe.</p>
           </motion.div>
 
           <motion.div
@@ -222,9 +222,9 @@ const LandingPage = () => {
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8, delay: 0.6 }}
           >
-            <div className="feature-icon">🎵</div>
-            <h3>Smart Memory</h3>
-            <p>Your DJ remembers your taste and creates personalized experiences</p>
+            <div className="feature-icon">🔁</div>
+            <h3>Learning DNA</h3>
+            <p>Aureya builds your musical DNA, predicting what you need before you ask.</p>
           </motion.div>
         </div>
       </section>

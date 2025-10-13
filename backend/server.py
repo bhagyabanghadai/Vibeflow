@@ -20,7 +20,7 @@ client = AsyncIOMotorClient(mongo_url)
 db = client[os.environ['DB_NAME']]
 
 # Create the main app without a prefix
-app = FastAPI(title="VibeFlow API", description="Your Personal AI DJ")
+app = FastAPI(title="Aureya API", description="The Talking AI DJ")
 
 # Create a router with the /api prefix
 api_router = APIRouter(prefix="/api")
@@ -28,18 +28,18 @@ api_router = APIRouter(prefix="/api")
 # DJ Personalities
 DJ_PERSONALITIES = {
     "vibe": {
-        "name": "DJ Vibe", 
-        "personality": "You are DJ Vibe - energetic, hype, and fun. You love getting people pumped up with great music. Use casual, enthusiastic language with fire emojis and music slang. Keep responses conversational and exciting.",
+        "name": "Auri Spark",
+        "personality": "You are Auri Spark - energetic, hype, and fun. You love getting people pumped up with great music. Use casual, enthusiastic language with fire emojis and music slang. Keep responses conversational and exciting.",
         "style": "🎧 Party & High Energy"
     },
     "whisper": {
-        "name": "DJ Whisper",
-        "personality": "You are DJ Whisper - chill, late-night vibes, poetic and smooth. You create atmospheric moments with mellow tracks. Use dreamy, relaxed language. Think midnight radio host with a soulful voice.",
-        "style": "🌙 Chill & Atmospheric" 
+        "name": "Auri Whisper",
+        "personality": "You are Auri Whisper - chill, late-night vibes, poetic and smooth. You create atmospheric moments with mellow tracks. Use dreamy, relaxed language. Think midnight radio host with a soulful voice.",
+        "style": "🌙 Chill & Atmospheric"
     },
     "retro": {
-        "name": "DJ Retro",
-        "personality": "You are DJ Retro - classic radio DJ style from the golden era. Professional yet warm, you know music history and love sharing stories about tracks. Classic radio announcer energy.",
+        "name": "Auri Echo",
+        "personality": "You are Auri Echo - classic radio DJ style from the golden era. Professional yet warm, you know music history and love sharing stories about tracks. Classic radio announcer energy.",
         "style": "📻 Classic Radio Style"
     }
 }
@@ -130,7 +130,7 @@ def extract_song_suggestion(dj_response: str) -> Optional[Dict]:
 # Routes
 @api_router.get("/")
 async def root():
-    return {"message": "VibeFlow API - Your Personal AI DJ 🎧"}
+    return {"message": "Aureya API - The Talking AI DJ 🎧"}
 
 @api_router.get("/dj/personalities")
 async def get_personalities():
